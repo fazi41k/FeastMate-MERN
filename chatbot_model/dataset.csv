@@ -1,0 +1,341 @@
+text,intent
+hi,greeting
+hello,greeting
+hey there,greeting
+good morning,greeting
+good evening,greeting
+hey feastmate,greeting
+hi there,greeting
+yo,greeting
+hello bot,greeting
+hey,greeting
+assalam o alaikum,greeting
+salam,greeting
+hii,greeting
+heyy,greeting
+good afternoon,greeting
+hello can you help me,greeting
+hi i need help,greeting
+hey whats up,greeting
+hello there,greeting
+greetings,greeting
+bye,goodbye
+goodbye,goodbye
+see you later,goodbye
+talk to you later,goodbye
+thanks bye,goodbye
+ok bye,goodbye
+gtg bye,goodbye
+see ya,goodbye
+catch you later,goodbye
+bye bye,goodbye
+thank you goodbye,goodbye
+that's all bye,goodbye
+im done bye,goodbye
+ok thanks bye,goodbye
+have a good day,goodbye
+take care,goodbye
+alright bye,goodbye
+cya,goodbye
+leaving now bye,goodbye
+done here bye,goodbye
+thanks,thanks
+thank you,thanks
+thanks a lot,thanks
+appreciate it,thanks
+thank you so much,thanks
+thanks for the help,thanks
+great thanks,thanks
+perfect thank you,thanks
+thankyou,thanks
+much appreciated,thanks
+thanks a ton,thanks
+cool thanks,thanks
+awesome thank you,thanks
+thanks buddy,thanks
+many thanks,thanks
+thanks for that,thanks
+ty,thanks
+thnx,thanks
+thank u,thanks
+thanks for helping,thanks
+who are you,bot_identity
+what are you,bot_identity
+are you a bot,bot_identity
+are you human,bot_identity
+what is your name,bot_identity
+tell me about yourself,bot_identity
+what can you do,bot_identity
+are you ai,bot_identity
+is this a real person,bot_identity
+who am i talking to,bot_identity
+what is feastmate ai,bot_identity
+introduce yourself,bot_identity
+what is your job,bot_identity
+are you a chatbot,bot_identity
+how do you work,bot_identity
+what are your capabilities,bot_identity
+can you help me with everything,bot_identity
+what services do you provide,bot_identity
+are you feastmate assistant,bot_identity
+explain what you do,bot_identity
+show me the menu,menu_inquiry
+what food do you have,menu_inquiry
+can i see the menu,menu_inquiry
+what's on the menu,menu_inquiry
+what do you serve,menu_inquiry
+show available food,menu_inquiry
+list all food items,menu_inquiry
+what can i order,menu_inquiry
+show me what you have,menu_inquiry
+display the menu please,menu_inquiry
+what items are available,menu_inquiry
+can you show the food list,menu_inquiry
+i want to see the menu,menu_inquiry
+what dishes do you offer,menu_inquiry
+show food options,menu_inquiry
+menu please,menu_inquiry
+what's available today,menu_inquiry
+give me the full menu,menu_inquiry
+what foods can i choose from,menu_inquiry
+show all items,menu_inquiry
+do you have burgers,category_inquiry
+show me pizzas,category_inquiry
+what drinks do you have,category_inquiry
+any sides available,category_inquiry
+list all burgers,category_inquiry
+show pizza options,category_inquiry
+what drinks can i order,category_inquiry
+do you sell fries,category_inquiry
+show me the drinks menu,category_inquiry
+what sides do you offer,category_inquiry
+any burger options,category_inquiry
+pizza menu please,category_inquiry
+show sides category,category_inquiry
+what's in the drinks category,category_inquiry
+do you have soft drinks,category_inquiry
+list pizza items,category_inquiry
+burgers available,category_inquiry
+show me sides,category_inquiry
+drinks list please,category_inquiry
+what pizzas are on the menu,category_inquiry
+how much is the burger,price_inquiry
+what's the price of pizza,price_inquiry
+how much does this cost,price_inquiry
+price of fries please,price_inquiry
+how much for a drink,price_inquiry
+what is the cost of the meal,price_inquiry
+how expensive is the pizza,price_inquiry
+tell me the price,price_inquiry
+how much do i have to pay,price_inquiry
+price list please,price_inquiry
+what's the rate of this item,price_inquiry
+cost of burger combo,price_inquiry
+how much for two pizzas,price_inquiry
+give me the prices,price_inquiry
+what does it cost,price_inquiry
+price for sides please,price_inquiry
+how much is a soft drink,price_inquiry
+total cost of my order,price_inquiry
+what's the price range,price_inquiry
+cheapest item on the menu,price_inquiry
+how do i place an order,place_order_help
+i want to order food,place_order_help
+help me order something,place_order_help
+how to add items to cart,place_order_help
+can you help me order,place_order_help
+guide me to place an order,place_order_help
+how do i checkout,place_order_help
+steps to order food,place_order_help
+i want to buy food,place_order_help
+how can i order a burger,place_order_help
+help me place my order,place_order_help
+how does ordering work here,place_order_help
+how to add to cart,place_order_help
+explain the ordering process,place_order_help
+i need to order something,place_order_help
+how do i buy pizza,place_order_help
+walk me through placing an order,place_order_help
+how to complete an order,place_order_help
+steps to checkout,place_order_help
+i want to place an order now,place_order_help
+where is my order,order_status
+what's the status of my order,order_status
+has my order been delivered,order_status
+track my order,order_status
+is my food ready,order_status
+when will my order arrive,order_status
+check my order status,order_status
+my order status please,order_status
+has my food left the kitchen,order_status
+is my order out for delivery,order_status
+order tracking please,order_status
+what happened to my order,order_status
+my order is taking too long,order_status
+did my order get confirmed,order_status
+status of order please,order_status
+is my order preparing,order_status
+when will my food be delivered,order_status
+check status of my last order,order_status
+my delivery status,order_status
+how long until my order arrives,order_status
+show my past orders,order_history
+what did i order before,order_history
+my order history please,order_history
+list my previous orders,order_history
+show all my orders,order_history
+what have i ordered in the past,order_history
+my previous order details,order_history
+can i see old orders,order_history
+show my order list,order_history
+history of my orders,order_history
+what did i buy last time,order_history
+show past purchases,order_history
+list of orders i made,order_history
+my orders so far,order_history
+past order details please,order_history
+show recent orders,order_history
+what orders have i placed,order_history
+review my order history,order_history
+my order log,order_history
+show me all orders i placed before,order_history
+how do i start a group order,group_order_help
+can i order with my friends,group_order_help
+how does group ordering work,group_order_help
+help me create a group order,group_order_help
+how to invite friends to my order,group_order_help
+start a group order please,group_order_help
+how do i split the bill,group_order_help
+can multiple people order together,group_order_help
+how to add friends to my cart,group_order_help
+explain group ordering,group_order_help
+how do i create a room for group order,group_order_help
+group order instructions,group_order_help
+how to order together with friends,group_order_help
+steps to start group ordering,group_order_help
+how does bill splitting work,group_order_help
+can i order as a group,group_order_help
+help with group order setup,group_order_help
+how to make a shared order,group_order_help
+guide me through group ordering,group_order_help
+how do i host a group order,group_order_help
+how do i join a group order,group_order_join
+i have a room code,group_order_join
+how to join my friend's order,group_order_join
+enter room code to join,group_order_join
+join group order please,group_order_join
+how do i use the room code,group_order_join
+can i join an existing group order,group_order_join
+join my friends order,group_order_join
+how to enter a group order room,group_order_join
+i want to join a group order,group_order_join
+add me to the group order,group_order_join
+how to become a group order member,group_order_join
+join order with room code,group_order_join
+how do i connect to my friends cart,group_order_join
+steps to join a group order,group_order_join
+let me join this order room,group_order_join
+how to join with a code,group_order_join
+connect me to group order,group_order_join
+i got invited to a group order how do i join,group_order_join
+join shared cart please,group_order_join
+what payment methods do you accept,payment_inquiry
+can i pay cash on delivery,payment_inquiry
+do you accept card payment,payment_inquiry
+how do i pay for my order,payment_inquiry
+is online payment available,payment_inquiry
+what are the payment options,payment_inquiry
+can i pay with card,payment_inquiry
+payment methods please,payment_inquiry
+how to pay for the order,payment_inquiry
+do you take cash,payment_inquiry
+is cash on delivery available,payment_inquiry
+what payment options do i have,payment_inquiry
+can i pay later,payment_inquiry
+how does payment work here,payment_inquiry
+accepted payment types,payment_inquiry
+do you support online payments,payment_inquiry
+how do i complete payment,payment_inquiry
+payment process please,payment_inquiry
+can i pay by card on delivery,payment_inquiry
+what's the payment procedure,payment_inquiry
+this is not what i ordered,complaint
+my order is wrong,complaint
+the food was cold,complaint
+my order never arrived,complaint
+this is taking too long,complaint
+i received the wrong item,complaint
+the app is not working properly,complaint
+my order is missing items,complaint
+this food tastes bad,complaint
+i am not happy with my order,complaint
+the delivery is late,complaint
+something is wrong with my order,complaint
+i want to complain,complaint
+the food quality was poor,complaint
+wrong item delivered,complaint
+my group order got cancelled unexpectedly,complaint
+this experience was disappointing,complaint
+i have an issue with my order,complaint
+the order got mixed up,complaint
+i want a refund,complaint
+yes,affirm
+yeah,affirm
+sure,affirm
+yes please,affirm
+of course,affirm
+correct,affirm
+that's right,affirm
+yup,affirm
+definitely,affirm
+absolutely,affirm
+yes that's correct,affirm
+confirmed,affirm
+sounds good,affirm
+okay yes,affirm
+yes go ahead,affirm
+right,affirm
+yes exactly,affirm
+true,affirm
+yes i agree,affirm
+affirmative,affirm
+no,deny
+nope,deny
+not really,deny
+no thanks,deny
+not now,deny
+no that's wrong,deny
+i don't think so,deny
+negative,deny
+no way,deny
+not interested,deny
+no i don't want that,deny
+nah,deny
+definitely not,deny
+that's incorrect,deny
+no not that one,deny
+cancel that,deny
+i disagree,deny
+no never mind,deny
+not this one,deny
+no stop,deny
+asdkjhaskjd,fallback
+blah blah random text,fallback
+xyzabc123,fallback
+what is the meaning of life,fallback
+tell me a joke about space,fallback
+who won the world cup in 1998,fallback
+what's the weather like on mars,fallback
+can you write my essay,fallback
+solve this math equation for me,fallback
+qwertyuiop,fallback
+random gibberish text here,fallback
+12345,fallback
+tell me about quantum physics,fallback
+what is the capital of france,fallback
+sing me a song,fallback
+help me with my homework,fallback
+asjdkajd askdjaksjd,fallback
+i don't know what to say,fallback
+hjkasd asdasd,fallback
+completely unrelated question here,fallback

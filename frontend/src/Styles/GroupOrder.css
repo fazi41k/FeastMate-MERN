@@ -1,0 +1,106 @@
+/* Container adjustments */
+.group-order-wrapper {
+    margin: 15px 0;
+    text-align: center;
+}
+
+/* Beautiful Single Toggle Button */
+.group-main-toggle-btn {
+    background-color: #2c3e50;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.2s ease-in-out;
+}
+.group-main-toggle-btn:hover {
+    background-color: #ff4757;
+    transform: translateY(-2px);
+}
+
+/* Full Screen Dark Blur Background Overlay */
+.group-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+/* Popup Center White Card */
+.group-modal-card {
+    background: white;
+    width: 90%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 16px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    text-align: left;
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+/* Close Button (X) */
+.close-modal-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #aaa;
+}
+.close-modal-btn:hover { color: #333; }
+
+/* Setup elements inside popup */
+.group-setup-box h2 { margin-top: 0; color: #2c3e50; }
+.group-setup-box p { color: #7f8c8d; font-size: 14px; margin-bottom: 20px; }
+
+.create-room-btn {
+    background: #ff4757;
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.modal-divider {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 11px;
+    color: #bbb;
+}
+
+.join-room-form { display: flex; flex-direction: column; gap: 10px; }
+.join-room-form input { padding: 10px; border: 1px solid #ddd; border-radius: 6px; }
+.join-room-btn { background: #2c3e50; color: white; border: none; padding: 10px; border-radius: 6px; font-weight: bold; cursor: pointer; }
+
+/* Active State Elements */
+.highlight-code { background: #ffe1e3; color: #ff4757; padding: 2px 8px; border-radius: 4px; }
+.members-tags { display: flex; gap: 5px; flex-wrap: wrap; }
+.member-tag { background: #f1f2f6; padding: 4px 10px; border-radius: 15px; font-size: 13px; }
+.shared-cart-list { background: #f8f9fa; padding: 10px; border-radius: 8px; font-size: 14px; }
+.shared-cart-item { display: flex; justify-content: space-between; padding: 5px 0; border-bottom: 1px solid #eee; }
+.added-by-label { font-size: 11px; color: #7f8c8d; }
+
+.bill-split-box { margin-top: 15px; background: #fffcfc; border: 1px solid #ffe1e3; padding: 10px; border-radius: 8px; }
+.split-table { width: 100%; font-size: 14px; }
+.share-amount { color: #2ecc71; font-weight: bold; text-align: right; }
+.total-row { border-top: 2px solid #ddd; font-weight: bold; }
+.place-group-order-btn { background: #2ecc71; color: white; border: none; width: 100%; padding: 10px; border-radius: 6px; margin: 10px 0 5px; font-weight: bold; cursor: pointer; }
+.leave-room-btn { background: #eee; border: none; width: 100%; padding: 8px; border-radius: 6px; cursor: pointer; }
